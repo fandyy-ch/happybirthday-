@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<title>terakhir</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ff9a9e,#fecfef);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+width:70%;
+max-width:700px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+img{
+width:200px;
+border-radius:20px;
+}
+
+#typing{
+font-size:20px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="riska4.jpg">
+
+<h1>harapan buat kamu 🎂</h1>
+
+<p>
+dii ulang tahun kamu yang ke 17 ini,
+pandii cuma pengen bilang...
+semoga kamu selalu bahagia yaa.
+</p>
+
+<p>
+semoga harii-harii kamu selalu dipenuhi hal hal baik,
+dan semoga semua yang kamu impikan
+pelan pelan bisa tercapai. amin yaaAllah
+</p>
+
+<p>
+pandii juga berharap semoga 
+kamu selalu punya alasan buat tersenyum,
+walaupun ituu hal kecill sekalipun.
+</p>
+
+</p>
+semoga dii umur kamu yang ke-17 inii
+semogaa kamu bisa menjadii pribadi yang lebih baikk lagii
+dari yang sebelumnya.
+
+<p>
+telimakacii yaa sayangg
+karena sudah hadir dii dunia inii.
+</p>
+
+<p>
+dan telimakacii jugaa yaa
+karena masih ada dii sinii sama pandii sampai sekarang.
+</p>
+
+<p>
+jujur ajaa,
+pandii senengg bisaa kenall kamu,
+seneng bisa ngobrol sama kamu,
+dan seneng bisa jadi bagian kecill darii harii-harii kamu.
+</p>
+
+<p>
+mungkin pandii bukan yang terbaik,
+tapii pandi bakall tetap berusaha
+jadi seseorang yang lebih baik lagii.
+</p>
+
+<p>
+semogaa ke depan kitaa bisa terus
+jalanin bareng pelan pelan yaa.
+</p>
+
+<p>
+sekali lagii,
+selamatt ulang tahun yaa sayangg hihihii🤍🎂🎉
+</p>
+
+<h2>darii pandii 🤍</h2>
+
+<p id="typing"></p>
+
+<audio autoplay loop>
+<source src="happybirthday.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+
+confetti({
+particleCount:150,
+spread:120,
+origin:{y:0.6}
+})
+
+const text="pandii cumaa ingin bilang.. telimakacii sudah menjadi seseorang yang sangatt berarti 🤍"
+
+let i=0
+
+function ketik(){
+
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i)
+i++
+setTimeout(ketik,50)
+}
+
+}
+
+ketik()
+
+</script>
+
+</body>
+</html>
